@@ -4,4 +4,4 @@ import os
 
 ##测试
 pytest.main()
-os.system("allure generate -o allure-results -c temps")
+os.system("allure generate -o allure-report -c allure-results")
